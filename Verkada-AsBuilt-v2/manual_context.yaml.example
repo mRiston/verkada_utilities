@@ -1,0 +1,27 @@
+sites:
+  - site_name: Phoenix West
+    comments:
+      - Loading dock has recurring badge-tailgating concern.
+    floorplans:
+      - name: Ground Floor
+        image_path: /absolute/path/to/phoenix-west-ground.png
+        notes: Main entry and admin wing.
+    doors:
+      - door_name: Main Entrance
+        door_id: ""
+        placement_notes: North lobby glass double door.
+        switch_name: FSW-PHXW-01
+        switch_port: port12
+        image_paths:
+          - /absolute/path/to/door-main-1.jpg
+        comments: Reader replaced 2026-02.
+    cameras:
+      - camera_name: Lobby Cam 1
+        camera_id: ""
+        camera_serial: ""
+        placement_notes: Ceiling mount above visitor desk.
+        switch_name: FSW-PHXW-01
+        switch_port: port24
+        image_paths:
+          - /absolute/path/to/camera-lobby-1.jpg
+        comments: Slight glare after 15:00 local time.

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+output/
+Archive.zip
+camera_asset_map.csv
+manual_context.yaml
+v2run.txt
+camera_mount_images/

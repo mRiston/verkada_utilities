@@ -1,0 +1,2 @@
+serial_normalized,camera_model,camera_mac,camera_ip,network_connectivity,mount_image_path
+HTRWNAQPWCWK,TD53-E,00:11:22:33:44:55,10.50.7.31,"Patch Panel 2 port 37 -> Switch 7 port 31 (Security Camera VLAN)","camera_mount_images/HTRWNAQPWCWK.png"
